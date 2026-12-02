@@ -12,7 +12,7 @@
   </picture>
 </div>
 
-Data Science Senior | Undergraduate Researcher in Korean NLP
+Data Science Senior · Undergraduate Researcher at DALI Lab, Myongji University (Korean NLP)
 
 데이터를 분석하고, 이를 실제 웹·앱 서비스로 구현하는 과정에 관심이 있습니다.
 
