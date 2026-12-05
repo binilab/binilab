@@ -35,6 +35,7 @@ Data Science Senior · Undergraduate Researcher at DALI Lab, Myongji University 
 ### 오픈소스 기여
 
 - **[deepset-ai/haystack #13957](https://github.com/deepset-ai/haystack/pull/13957)** (Merged): `LLMEvaluator`가 한국어 등 비영어 few-shot 예시를 `\uXXXX`로 바꿔 LLM에 보내던 버그 수정 ([이슈 #13956](https://github.com/deepset-ai/haystack/issues/13956))
+- **[confident-ai/deepeval #3788](https://github.com/confident-ai/deepeval/pull/3788)** (Merged): `ArenaGEval`이 한국어 등 비영어 입력을 `\uXXXX`로 바꿔 심사 LLM에 보내던 같은 종류의 버그 수정 ([이슈 #3787](https://github.com/confident-ai/deepeval/issues/3787))
 
 ### 그 밖의 프로젝트
 
