@@ -1,6 +1,14 @@
 # 김원빈
 
-명지대학교 DALI Lab 학부연구생입니다. 연구실에서는 자연어 처리와 컴퓨터 비전 논문을 읽고 있습니다. 아래는 그동안 다룬 프로젝트입니다.
+## 한글 표기가 바뀌면 AI 판정도 달라질까?
+
+LLM 평가 프롬프트에서 한국어가 `\uXXXX`로 바뀌는 문제를 다뤘습니다. 평가 프롬프트에 한글이 그대로 남는지 확인하는 테스트가 두 PR에 들어갔고, 모두 머지됐습니다. [Haystack #13957](https://github.com/deepset-ai/haystack/pull/13957) · [DeepEval #3788](https://github.com/confident-ai/deepeval/pull/3788)
+
+**직접 검수** · 별점과 자동 판정을 가리고 배달 리뷰 72건의 불만 여부를 판정했습니다. 이 중 이미 판정을 마친 24건을 비교 실험에 썼습니다.
+
+**실험 결과** · 같은 Qwen2.5 3B 모델과 판정 기준에서 리뷰의 한글 표기만 바꿨더니 24건 중 9건의 판정이 달라졌습니다. 사람 판정과의 일치는 한글 원문 **22/24**, 이스케이프 입력 **15/24**였습니다. [실패 사례와 실행 방법](https://github.com/binilab/korean-review-agent#한글-표기만-바꿔-모델-판정-비교)
+
+명지대학교 DALI Lab 학부연구생입니다. 연구실에서는 자연어 처리와 컴퓨터 비전 논문을 읽고 있습니다.
 
 ## 프로젝트
 
@@ -10,13 +18,6 @@
   3인 팀에서 아동 수요에 비해 교육·놀이 시설이 부족한 지역을 찾는 일을 맡았습니다. 세종시 데이터·AI 활용 경진대회 본선에 진출했습니다. [제가 맡은 분석](https://github.com/binilab/sejong-child-infra-analysis/blob/main/docs/individual-report.md)
 - **[배달 리뷰 원문 검토 도구](https://github.com/binilab/korean-review-agent)**  
   별점과 자동 판정을 가린 리뷰 72건을 읽었습니다. 배달비만 불만인 리뷰는 배송 과정에 대한 불만에서 뺐고, 4점을 줬어도 기다림에 불만을 적은 경우는 따로 확인했습니다.
-
-## 오픈소스
-
-LLM 평가 프롬프트에서 한국어가 이스케이프 문자로 바뀌는 문제를 다뤘습니다. 두 PR 모두 머지됐습니다.
-
-- [Haystack #13957](https://github.com/deepset-ai/haystack/pull/13957) · `LLMEvaluator`에 들어가는 예시
-- [DeepEval #3788](https://github.com/confident-ai/deepeval/pull/3788) · `ArenaGEval`에 들어가는 심사 입력
 
 ## 그 밖의 작업
 
