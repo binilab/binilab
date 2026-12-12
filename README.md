@@ -8,14 +8,14 @@ Haystack `LLMEvaluator`와 DeepEval `ArenaGEval`이 한국어 예시·심사 입
 
 **실험 결과** · 같은 리뷰를 Qwen2.5 3B에 한글 원문과 `\uXXXX` 이스케이프로 보냈습니다. 사람이 불만으로 판정한 9건 중 원문 입력은 **8건**을 잡았고, 이스케이프 입력은 24건 모두 ‘불만 없음’으로 답해 **0건**이었습니다. [실패 사례와 실행 방법](https://github.com/binilab/korean-review-agent#한글-표기만-바꿔-모델-판정-비교)
 
-명지대학교 DALI Lab 학부연구생입니다. 연구실에서는 자연어 처리와 컴퓨터 비전 논문을 읽고 있습니다.
+명지대학교 DALI Lab 학부연구생입니다. 연구실에서는 자연어 처리와 컴퓨터 비전 논문을 읽고, 2026년 11월 연구 동향 세미나에서 「From RAG to Agentic Search」를 발표했습니다.
 
 ## 프로젝트
 
 - **[한국어 리뷰 판정 LLM 평가](https://github.com/binilab/korean-review-agent)**  
   별점과 자동 판정을 가린 리뷰 72건을 직접 판정하고, 규칙·별점·LLM 판정을 사람 판정과 비교했습니다. 배달비만 불만인 리뷰는 배송 과정 불만에서 빼고, 4점을 줬어도 기다림에 불만을 적은 경우는 따로 확인했습니다.
 - **[SupportOps AI](https://github.com/binilab/SupportOps-ai)**  
-  근거를 인용하고 근거가 부족하면 답을 보류하는 한국어 커머스 상담 에이전트입니다. BM25와 임베딩 검색을 RRF로 묶고, 모델이 인용한 문서 ID를 코드로 검증합니다. 미리 고정한 40문항 평가셋에서 정책 검색 Recall@5 0.973, 답하면 안 되는 질문 보류 15/15였습니다.
+  근거를 인용하고 근거가 부족하면 답을 보류하는 한국어 커머스 상담 에이전트입니다. BM25와 임베딩 검색을 RRF로 묶고, 모델이 인용한 문서 ID를 코드로 검증합니다. 같은 도구를 읽기 전용 MCP 서버로도 제공합니다. 미리 고정한 40문항 평가셋에서 정책 검색 Recall@5 0.973, 답하면 안 되는 질문 보류 15/15였습니다.
 - **[국가장학금 문의 답변 검토 도구](https://github.com/binilab/scholarship-answer-review)**  
   “신청이랑 서류 제출은 각각 언제까지예요?”라는 질문에 두 날짜와 근거가 된 공지 문단을 보여줍니다. 공지에서 쓰는 말과 질문에 쓰는 말이 다를 때 어떤 문단을 찾는지도 [따로 비교했습니다](https://github.com/binilab/scholarship-answer-review#논문-읽고-확인한-검색-실험).
 - **[세종시 아동·육아 인프라 접근성 분석](https://github.com/binilab/sejong-child-infra-analysis)**  
@@ -25,7 +25,7 @@ Haystack `LLMEvaluator`와 DeepEval `ArenaGEval`이 한국어 예시·심사 입
 
 - [따릉이 이용 패턴](https://github.com/binilab/bigdata-seoul-bike-analysis) · Hadoop·Hive·Spark로 2017년과 2025년 기록 비교
 - [언론인 AI 활용·전환 스트레스](https://github.com/binilab/journalist-ai-stress) · 2023년과 2025년 조사 비교
-- **App Store** · [빌린것](https://apps.apple.com/kr/app/id6808165525) · [참았다](https://apps.apple.com/kr/app/id6807487290) · [너차례](https://apps.apple.com/kr/app/id6808867640) · [픽셋](https://apps.apple.com/kr/app/id6806772028)
+- **App Store** · [참았다](https://apps.apple.com/kr/app/id6807487290) · [너차례](https://apps.apple.com/kr/app/id6808867640)
 - **웹·모바일** · [OurTime](https://github.com/binilab/team-scheduling) · [왔어](https://github.com/binilab/watseo-app)
 
 [이메일](mailto:rladnjsqls94@gmail.com)
