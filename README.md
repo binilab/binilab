@@ -23,6 +23,7 @@ Haystack `LLMEvaluator`와 DeepEval `ArenaGEval`이 한국어 예시·심사 입
 
 ## 그 밖의 작업
 
+- [환불·취소 승인 흐름](https://github.com/binilab/refund-approval-graph) · LangGraph로 LLM 초안 검사와 상담원 승인 대기·재개
 - [따릉이 이용 패턴](https://github.com/binilab/bigdata-seoul-bike-analysis) · Hadoop·Hive·Spark로 2017년과 2025년 기록 비교
 - [언론인 AI 활용·전환 스트레스](https://github.com/binilab/journalist-ai-stress) · 2023년과 2025년 조사 비교
 - **App Store** · [참았다](https://apps.apple.com/kr/app/id6807487290) · [너차례](https://apps.apple.com/kr/app/id6808867640)
