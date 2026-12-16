@@ -18,6 +18,10 @@ Haystack `LLMEvaluator`와 DeepEval `ArenaGEval`이 한국어 예시·심사 입
   근거를 인용하고 근거가 부족하면 답을 보류하는 한국어 커머스 상담 에이전트입니다. BM25와 임베딩 검색을 RRF로 묶고, 모델이 인용한 문서 ID를 코드로 검증합니다. 같은 도구를 읽기 전용 MCP 서버로도 제공합니다. 미리 고정한 40문항 평가셋에서 정책 검색 Recall@5 0.973, 답하면 안 되는 질문 보류 15/15였습니다.
 - **[국가장학금 문의 답변 검토 도구](https://github.com/binilab/scholarship-answer-review)**  
   “신청이랑 서류 제출은 각각 언제까지예요?”라는 질문에 두 날짜와 근거가 된 공지 문단을 보여줍니다. 공지에서 쓰는 말과 질문에 쓰는 말이 다를 때 어떤 문단을 찾는지도 [따로 비교했습니다](https://github.com/binilab/scholarship-answer-review#논문-읽고-확인한-검색-실험).
+- **[명지대 공지 도우미](https://github.com/binilab/mju-notice-helper)**  
+  장학금 도구를 학교 공지 게시판으로 넓혀서, 공지를 근거로 답하고 근거가 없으면 답하지 않게 만들고 있습니다. 답변 기능을 만들기 전에 최종 평가 질문 30개를 먼저 커밋해 두고 한 번만 채점했고, 기대 동작 일치 26/30, 정답 사실을 모두 보여준 답 11/19였습니다. 답하면 안 되는데 답한 2건도 README에 적었습니다.
+- **[한국어 영화 리뷰 감성 분류 파인튜닝](https://github.com/binilab/korean-sentiment-finetune)**  
+  KoELECTRA-small을 NSMC 3만 6천 문장으로 파인튜닝해 테스트 정확도 86.7%가 나왔습니다. 같은 데이터의 TF-IDF 기준선(85.0%)보다는 높았지만, 기준선에 전체 데이터를 주면 86.8%로 거의 같아서 그 결과도 같이 정리했습니다.
 - **[세종시 아동·육아 인프라 접근성 분석](https://github.com/binilab/sejong-child-infra-analysis)**  
   3인 팀에서 아동 수요에 비해 교육·놀이 시설이 부족한 지역을 찾는 일을 맡았습니다. 세종시 데이터·AI 활용 경진대회 본선에 진출했습니다. [제가 맡은 분석](https://github.com/binilab/sejong-child-infra-analysis/blob/main/docs/individual-report.md)
 
