@@ -2,7 +2,7 @@
 
 ## 한글 표기가 바뀌면 AI 판정도 달라질까?
 
-Haystack `LLMEvaluator`와 DeepEval `ArenaGEval`이 한국어 예시·심사 입력을 `\uXXXX`로 바꿔 심사 모델에 보내는 문제를 이슈로 보고하고, `ensure_ascii=False` 수정과 회귀 테스트를 PR로 제출했습니다. 두 PR 모두 머지됐고, Haystack 수정은 v3.6.0-rc1에 포함됐습니다. [Haystack #13957](https://github.com/deepset-ai/haystack/pull/13957) · [DeepEval #3788](https://github.com/confident-ai/deepeval/pull/3788)
+Haystack `LLMEvaluator`와 DeepEval `ArenaGEval`이 한국어 예시·심사 입력을 `\uXXXX`로 바꿔 심사 모델에 보내는 문제를 이슈로 보고하고, `ensure_ascii=False` 수정과 회귀 테스트를 PR로 제출했습니다. 두 PR 모두 머지됐고, Haystack 수정은 v3.6.0-rc1에 포함됐습니다. Haystack PR 리뷰에서 `StructuredOutputHook`이 형식이 틀린 답을 다시 요청할 때 보내는 메시지에도 같은 문제가 있다는 의견을 받아 후속 PR로 고쳤고, 이것도 머지됐습니다. [Haystack #13957](https://github.com/deepset-ai/haystack/pull/13957) · [Haystack #14219](https://github.com/deepset-ai/haystack/pull/14219) · [DeepEval #3788](https://github.com/confident-ai/deepeval/pull/3788)
 
 **직접 판정** · 라벨링 가이드를 쓰고, 별점과 자동 판정을 가린 배달 리뷰 72건을 직접 판정했습니다. 그중 24건(불만 9건)을 비교 실험에 썼습니다.
 
