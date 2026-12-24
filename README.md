@@ -29,6 +29,7 @@ LLM 평가 도구에서 한글이 `\uXXXX`로 바뀐 채 모델에 들어가는 
 
 **앱·웹**
 
-- App Store에 올린 앱: [참았다](https://apps.apple.com/kr/app/id6807487290), [너차례](https://apps.apple.com/kr/app/id6808867640)
+- App Store에 올린 앱: [참았다](https://apps.apple.com/kr/app/id6807487290), [너차례](https://apps.apple.com/kr/app/id6808867640), [모각동](https://apps.apple.com/kr/app/id6850272695)
+- [도트집](https://dotzip.app): 픽셀 캐릭터로 한 교실에 모이는 졸업 기념 웹 서비스 (Next.js)
 - [OurTime](https://github.com/binilab/team-scheduling): 팀플 시간 맞추기 (Next.js)
 - [왔어](https://github.com/binilab/watseo-app): 집에 도착하면 QR로 알려주는 앱 (React Native)
