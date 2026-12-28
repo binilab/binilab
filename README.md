@@ -1,6 +1,6 @@
 # 김원빈
 
-명지대학교에서 데이터사이언스를 전공하고 있고, DALI Lab에서 학부연구생으로 있습니다. 요즘은 한국어 문서 검색과 LLM 평가를 공부하고 있습니다.
+명지대학교에서 데이터사이언스를 전공하고 DALI Lab에서 학부연구생으로 활동하고 있습니다. LLM이 만든 답을 문서와 데이터로 검증하고, 평가 과정에서 놓친 오류까지 분석하는 AI 시스템을 만듭니다.
 
 메일: rladnjsqls94@gmail.com
 
@@ -8,38 +8,26 @@
 
 ### [SupportOps AI](https://github.com/binilab/SupportOps-ai) · [공개 데모](https://supportops-ai-demo-e00z.onrender.com)
 
-쇼핑몰 상담원이 배송비나 환불 조건을 물으면 관련 정책 조항을 근거로 답합니다. 주문번호를 입력하면 주문 상태를 조회해 취소 가능 여부를 판단합니다.
+쇼핑몰 상담원이 배송비나 환불 조건을 물으면 비정형 정책 문서에서 관련 조항을 하이브리드 검색으로 찾아 답변에 근거를 인용합니다. 주문 상태를 조회해 취소 가능 여부도 판단합니다.
 
-사용 기술 · Python, FastAPI, PostgreSQL, pgvector, OpenAI API, Langfuse, MCP
+- 정책 문서 RAG · 주문 조회 · MCP · 자동화 테스트 134개
+- 공개 데모는 5개 시나리오로 제한됩니다. 정책 답변은 미리 생성했고, 주문 조회와 취소 가능 여부 판단은 요청할 때 처리합니다.
 
-### [환불·취소 승인 흐름](https://github.com/binilab/refund-approval-graph)
+### [Verified SQL Agent](https://github.com/binilab/verified-sql-agent)
 
-LLM이 작성한 환불·취소 답변을 상담원이 검토하고 승인해야 고객에게 전달되도록 LangGraph로 구현했습니다.
+자연어 질문을 정형 데이터베이스용 SQL로 변환합니다. SQLGlot으로 구문 트리(AST)를 분석해 안전성과 집계 오류를 검사하고, 읽기 전용으로 실행한 뒤 답변 속 숫자를 조회 결과와 대조합니다.
+
+- 자체 제작 37문항을 집계 검사 ON/OFF로 총 74회 평가했습니다. ON은 35/37(94.6%), OFF는 34/37이었습니다. 로컬에서는 데모 테스트를 포함해 130개가 통과했습니다. 원격 CI에서는 129개가 통과했고 데모 테스트 1개는 스킵됐습니다.
+- 점수가 달랐던 문항에는 검증기가 개입하지 않았습니다. [평가 리포트](https://github.com/binilab/verified-sql-agent/blob/main/eval/reports/2026-12-29-openai.md)에 정답 SQL을 차단한 오탐과 채점 기준의 한계를 분석했습니다.
 
 ## 오픈소스 기여
 
-LLM 평가 도구에서 한글이 `\uXXXX`로 바뀐 채 모델에 들어가는 버그를 고쳤습니다.
+평가 프롬프트와 스키마 교정 메시지에서 한글 등 비ASCII 문자가 유니코드 이스케이프 형태로 전달되는 문제를 수정했습니다. 세 PR 모두 병합됐습니다.
 
-- Haystack [#13957](https://github.com/deepset-ai/haystack/pull/13957), [#14219](https://github.com/deepset-ai/haystack/pull/14219)
-- DeepEval [#3788](https://github.com/confident-ai/deepeval/pull/3788)
+- Haystack [#13957](https://github.com/deepset-ai/haystack/pull/13957) 평가 예시 · [#14219](https://github.com/deepset-ai/haystack/pull/14219) 스키마 교정 메시지
+- DeepEval [#3788](https://github.com/confident-ai/deepeval/pull/3788) ArenaGEval 평가 프롬프트
 
 ## 보조 프로젝트
 
-**LLM**
-
-- [한국어 배달 리뷰 분석](https://github.com/binilab/korean-review-agent) (개발 중) · 별점은 높지만 배달 지연을 언급한 리뷰 찾기
-- [국가장학금 문의 답변](https://github.com/binilab/scholarship-answer-review), [명지대 공지 도우미](https://github.com/binilab/mju-notice-helper): 공지에서 답을 찾아 원문과 같이 보여주는 도구
-- [영화 리뷰 감성 분류](https://github.com/binilab/korean-sentiment-finetune): KoELECTRA 파인튜닝
-
-**데이터 분석**
-
-- [세종시 아동·육아 인프라 분석](https://github.com/binilab/sejong-child-infra-analysis): 3인 팀, 세종시 데이터·AI 활용 경진대회 본선 진출
-- [따릉이 이용 패턴 분석](https://github.com/binilab/bigdata-seoul-bike-analysis): Hive, Spark
-- [기자들의 AI 활용과 피로도 분석](https://github.com/binilab/journalist-ai-stress): 언론인 조사 데이터
-
-**앱·웹**
-
-- App Store에 올린 앱: [참았다](https://apps.apple.com/kr/app/id6807487290), [너차례](https://apps.apple.com/kr/app/id6808867640), [모각동](https://apps.apple.com/kr/app/id6850272695)
-- [도트집](https://dotzip.app): 픽셀 캐릭터로 한 교실에 모이는 졸업 기념 웹 서비스 (Next.js)
-- [OurTime](https://github.com/binilab/team-scheduling): 팀플 시간 맞추기 (Next.js)
-- [왔어](https://github.com/binilab/watseo-app): 집에 도착하면 QR로 알려주는 앱 (React Native)
+- [환불·취소 승인 흐름](https://github.com/binilab/refund-approval-graph) · LangGraph로 상담원이 LLM 답변을 검토하고 승인한 뒤 고객에게 전달하는 절차(HITL)를 구현했습니다.
+- [세종시 아동·육아 인프라 분석](https://github.com/binilab/sejong-child-infra-analysis) · 3인 팀으로 세종시 데이터·AI 활용 경진대회 본선에 진출했습니다.
