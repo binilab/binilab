@@ -26,8 +26,10 @@
 
 - Haystack [#13957](https://github.com/deepset-ai/haystack/pull/13957) 평가 예시 · [#14219](https://github.com/deepset-ai/haystack/pull/14219) 스키마 교정 메시지
 - DeepEval [#3788](https://github.com/confident-ai/deepeval/pull/3788) ArenaGEval 평가 프롬프트
+- [배달 리뷰 한글 표기 비교 실험](https://github.com/binilab/korean-review-agent) · 위 수정의 실제 영향을 확인하려고 배달 리뷰 24건(불만 9건, Qwen2.5 3B)으로 비교했습니다. 한글 원문은 8/9건, 길이만 맞춘 입력은 7/9건을 찾았지만 `\uXXXX` 이스케이프 입력은 0/9건이었습니다.
 
 ## 보조 프로젝트
 
 - [환불·취소 승인 흐름](https://github.com/binilab/refund-approval-graph) · LangGraph로 상담원이 LLM 답변을 검토하고 승인한 뒤 고객에게 전달하는 절차(HITL)를 구현했습니다.
+- [한국어 영화 리뷰 감성 분류](https://github.com/binilab/korean-sentiment-finetune) · Hugging Face Trainer 없이 PyTorch 학습 루프로 KoELECTRA-small을 파인튜닝해 TF-IDF 기준선과 비교하고 NSMC 오답·노이즈 라벨을 분석했습니다.
 - [세종시 아동·육아 인프라 분석](https://github.com/binilab/sejong-child-infra-analysis) · 3인 팀으로 세종시 데이터·AI 활용 경진대회 본선에 진출했습니다.
