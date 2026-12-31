@@ -33,3 +33,5 @@
 - [환불·취소 승인 흐름](https://github.com/binilab/refund-approval-graph) · LangGraph로 상담원이 LLM 답변을 검토하고 승인한 뒤 고객에게 전달하는 절차(HITL)를 구현했습니다.
 - [한국어 영화 리뷰 감성 분류](https://github.com/binilab/korean-sentiment-finetune) · Hugging Face Trainer 없이 PyTorch 학습 루프로 KoELECTRA-small을 파인튜닝해 TF-IDF 기준선과 비교하고 NSMC 오답·노이즈 라벨을 분석했습니다.
 - [세종시 아동·육아 인프라 분석](https://github.com/binilab/sejong-child-infra-analysis) · 3인 팀으로 세종시 데이터·AI 활용 경진대회 본선에 진출했습니다.
+- [언론인 AI 도입·피로도 조사 분석](https://github.com/binilab/journalist-ai-stress) · 2023·2025년 언론인 조사(4,031명)로 AI 사용·디지털 피로 격차를 진단하고 맞춤 지원안을 제안했습니다.
+- [국가장학금 공지 검색 실험](https://github.com/binilab/scholarship-answer-review) · Adaptive-RAG 아이디어를 적용해 키워드 결과가 부족할 때만 임베딩을 호출하는 검색 실험(임베딩 15회→11회, 근거 14/15 유지)을 진행했습니다.
